@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
 import { emailConfig } from '../data/config';
+import ViewCounter from '../components/ViewCounter';
 
 const Contact = () => {
     const form = useRef();
@@ -87,6 +88,7 @@ const Contact = () => {
 
             <div className="mt-[100px] text-[13px] text-text-secondary py-[20px] text-center font-mono">
                 <p>Designed & Built by Varun Bharadwaj</p>
+                <ViewCounter />
             </div>
         </section>
     );
