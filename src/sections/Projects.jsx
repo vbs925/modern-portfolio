@@ -7,7 +7,7 @@ const Projects = () => {
     return (
         <section id="projects" className="section container">
             <h2 className="flex items-center relative gap-[20px] text-[26px] md:text-[32px] font-bold font-sans text-text-primary mb-[40px] w-full whitespace-nowrap after:content-[''] after:block after:h-[1px] after:bg-bg-tertiary after:w-[300px] after:relative after:top-[2px]">
-                <span className="font-mono text-text-accent text-[20px] font-normal mr-[10px]">03.</span> Some Things I've Built
+                <span className="font-mono text-text-accent text-[20px] font-normal mr-[10px]">03.</span> Projects I've Built 💻
             </h2>
             <div className="flex flex-col gap-[100px] mt-[50px]">
                 {projects.map((project, index) => (
